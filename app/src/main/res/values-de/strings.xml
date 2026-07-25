@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">GyroMouse-Zeiger</string>
+    <string name="service_desc">Bewegt einen Bildschirmzeiger durch Neigen des Telefons. Lauter: kurz = Tippen, lang = langes Drücken. Leiser: kurz = zentrieren, halten + neigen = ziehen. Nach links schnellen = Zurück, nach unten schnellen = Startbildschirm. Eine alternative Eingabemethode für Geräte mit defektem Touchscreen.</string>
+    <string name="main_title">GyroMouse — virtuelle Gyroskop-Maus</string>
+    <string name="status_enabled">✅ Dienst läuft — der Zeiger sollte sichtbar sein</string>
+    <string name="status_disabled">❌ Dienst ist nicht aktiviert</string>
+    <string name="btn_open_accessibility">Bedienungshilfen öffnen und aktivieren</string>
+    <string name="settings_section">Einstellungen (sofort wirksam)</string>
+    <string name="sensitivity_label">Zeiger-Empfindlichkeit: %1$d%%</string>
+    <string name="flick_switch">Schnell-Gesten (links = Zurück, unten = Start)</string>
+    <string name="flick_scale_label">Auslösekraft: %1$d%% (höher = weniger Fehlauslösungen)</string>
+    <string name="help_text">Bedienung:\n\n• Telefon neigen → der Zeiger bewegt sich in diese Richtung (stärker = schneller)\n• Lauter kurz drücken → Tippen\n• Lauter lang drücken → langes Drücken\n• Leiser kurz drücken → zentrieren (aktuelle Haltung wird neutral)\n• Leiser halten + neigen → ziehen / wischen\n• Telefon nach links schnellen → Zurück\n• Telefon nach unten schnellen → Startbildschirm\n\nWenn der Touchscreen unbrauchbar ist, kann der Dienst per ADB aktiviert werden:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Kein Rotationsvektor-Sensor gefunden — GyroMouse funktioniert auf diesem Gerät nicht</string>
+    <string name="toast_started">GyroMouse gestartet: Neigen zum Bewegen, Lauter zum Tippen, Leiser zum Zentrieren</string>
+    <string name="toast_recentered">Zentriert</string>
+    <string name="toast_back">◀ Zurück</string>
+    <string name="toast_home">● Start</string>
+    <string name="toast_rec_started">Sensordaten werden aufgezeichnet: %1$s</string>
+    <string name="toast_rec_stopped">Aufzeichnung beendet</string>
+    <string name="toast_rec_failed">Aufzeichnung konnte nicht gestartet werden: %1$s</string>
+    <string name="notif_channel">Dauerbetrieb</string>
+    <string name="notif_title">GyroMouse läuft</string>
+    <string name="notif_text">Zeigerdienst aktiv — bitte nicht entfernen</string>
+</resources>

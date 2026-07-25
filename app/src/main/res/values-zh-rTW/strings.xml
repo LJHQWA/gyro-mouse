@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">GyroMouse 游標</string>
+    <string name="service_desc">透過傾斜手機移動螢幕上的虛擬游標。音量上鍵：短按=點擊，長按=長按螢幕；音量下鍵：短按=姿態回中，按住+傾斜=拖曳滑動。向左甩=返回，向下甩=桌面。為觸控螢幕損壞的裝置提供替代操作方式。</string>
+    <string name="main_title">GyroMouse 陀螺儀虛擬滑鼠</string>
+    <string name="status_enabled">✅ 服務運行中，游標應該已經出現</string>
+    <string name="status_disabled">❌ 服務未啟用</string>
+    <string name="btn_open_accessibility">開啟無障礙設定啟用服務</string>
+    <string name="settings_section">設定（即時生效）</string>
+    <string name="sensitivity_label">游標靈敏度：%1$d%%</string>
+    <string name="flick_switch">甩動手勢（左甩=返回，下甩=桌面）</string>
+    <string name="flick_scale_label">甩動觸發力度：%1$d%%（越大越不易誤觸）</string>
+    <string name="help_text">使用方法：\n\n• 傾斜手機 → 游標向傾斜方向移動（傾角越大越快）\n• 音量上鍵短按 → 點擊\n• 音量上鍵長按 → 長按螢幕\n• 音量下鍵短按 → 姿態回中（以目前握持角度為中心）\n• 按住音量下鍵 + 傾斜 → 拖曳 / 滑動\n• 向左甩手機 → 返回\n• 向下甩手機 → 桌面\n\n無法觸控螢幕時，可透過 ADB 直接啟用服務：\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">找不到旋轉向量感測器，GyroMouse 無法在此裝置上運作</string>
+    <string name="toast_started">GyroMouse 已啟動：傾斜移動，音量上鍵點擊，音量下鍵回中</string>
+    <string name="toast_recentered">已回中</string>
+    <string name="toast_back">◀ 返回</string>
+    <string name="toast_home">● 桌面</string>
+    <string name="toast_rec_started">開始錄製感測器資料：%1$s</string>
+    <string name="toast_rec_stopped">錄製已停止</string>
+    <string name="toast_rec_failed">錄製啟動失敗：%1$s</string>
+    <string name="notif_channel">保活</string>
+    <string name="notif_title">GyroMouse 運行中</string>
+    <string name="notif_text">游標服務保活中，請勿清除</string>
+</resources>

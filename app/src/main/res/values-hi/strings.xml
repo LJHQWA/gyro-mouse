@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">GyroMouse पॉइंटर</string>
+    <string name="service_desc">फ़ोन को झुकाकर स्क्रीन पर पॉइंटर चलाएँ। वॉल्यूम अप: छोटा दबाव = टैप, लंबा = देर तक दबाना। वॉल्यूम डाउन: छोटा = केंद्र पर लाएँ, दबाए रखें + झुकाएँ = ड्रैग। बाईं ओर झटका = वापस, नीचे झटका = होम। टूटी टच स्क्रीन वाले उपकरणों के लिए वैकल्पिक इनपुट तरीका।</string>
+    <string name="main_title">GyroMouse — जायरोस्कोप वर्चुअल माउस</string>
+    <string name="status_enabled">✅ सेवा चल रही है — पॉइंटर दिखना चाहिए</string>
+    <string name="status_disabled">❌ सेवा सक्षम नहीं है</string>
+    <string name="btn_open_accessibility">सक्षम करने के लिए सुलभता सेटिंग खोलें</string>
+    <string name="settings_section">सेटिंग (तुरंत लागू)</string>
+    <string name="sensitivity_label">पॉइंटर संवेदनशीलता: %1$d%%</string>
+    <string name="flick_switch">झटका इशारे (बाएँ = वापस, नीचे = होम)</string>
+    <string name="flick_scale_label">ट्रिगर बल: %1$d%% (अधिक = कम आकस्मिक ट्रिगर)</string>
+    <string name="help_text">उपयोग विधि:\n\n• फ़ोन झुकाएँ → पॉइंटर उसी दिशा में चलता है (अधिक झुकाव = तेज़)\n• वॉल्यूम अप छोटा दबाव → टैप\n• वॉल्यूम अप लंबा दबाव → देर तक दबाना\n• वॉल्यूम डाउन छोटा दबाव → केंद्र पर लाएँ (वर्तमान पकड़ तटस्थ बन जाती है)\n• वॉल्यूम डाउन दबाए रखें + झुकाएँ → ड्रैग / स्वाइप\n• फ़ोन को बाईं ओर झटका दें → वापस\n• फ़ोन को नीचे झटका दें → होम\n\nयदि टच स्क्रीन काम नहीं करती, तो सेवा ADB से सक्षम की जा सकती है:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">रोटेशन वेक्टर सेंसर नहीं मिला — इस डिवाइस पर GyroMouse काम नहीं कर सकता</string>
+    <string name="toast_started">GyroMouse शुरू: झुकाकर चलाएँ, वॉल्यूम अप से टैप, वॉल्यूम डाउन से केंद्र</string>
+    <string name="toast_recentered">केंद्र पर लाया गया</string>
+    <string name="toast_back">◀ वापस</string>
+    <string name="toast_home">● होम</string>
+    <string name="toast_rec_started">सेंसर डेटा रिकॉर्ड हो रहा है: %1$s</string>
+    <string name="toast_rec_stopped">रिकॉर्डिंग रुकी</string>
+    <string name="toast_rec_failed">रिकॉर्डिंग शुरू नहीं हो सकी: %1$s</string>
+    <string name="notif_channel">सक्रिय रखें</string>
+    <string name="notif_title">GyroMouse चल रहा है</string>
+    <string name="notif_text">पॉइंटर सेवा सक्रिय — कृपया न हटाएँ</string>
+</resources>

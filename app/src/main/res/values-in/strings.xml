@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">Penunjuk GyroMouse</string>
+    <string name="service_desc">Gerakkan penunjuk di layar dengan memiringkan ponsel. Volume naik: tekan singkat = ketuk, lama = tekan lama. Volume turun: singkat = kembali ke tengah, tahan + miringkan = seret. Sentakan ke kiri = Kembali, sentakan ke bawah = Beranda. Metode input alternatif untuk perangkat dengan layar sentuh rusak.</string>
+    <string name="main_title">GyroMouse — mouse virtual giroskop</string>
+    <string name="status_enabled">✅ Layanan berjalan — penunjuk seharusnya terlihat</string>
+    <string name="status_disabled">❌ Layanan belum diaktifkan</string>
+    <string name="btn_open_accessibility">Buka setelan Aksesibilitas untuk mengaktifkan</string>
+    <string name="settings_section">Setelan (langsung berlaku)</string>
+    <string name="sensitivity_label">Sensitivitas penunjuk: %1$d%%</string>
+    <string name="flick_switch">Gerakan sentakan (kiri = Kembali, bawah = Beranda)</string>
+    <string name="flick_scale_label">Kekuatan pemicu: %1$d%% (lebih besar = lebih jarang terpicu tak sengaja)</string>
+    <string name="help_text">Cara pakai:\n\n• Miringkan ponsel → penunjuk bergerak ke arah itu (semakin miring = semakin cepat)\n• Volume naik tekan singkat → ketuk\n• Volume naik tekan lama → tekan lama\n• Volume turun tekan singkat → kembali ke tengah (pegangan saat ini menjadi netral)\n• Tahan volume turun + miringkan → seret / geser\n• Sentakkan ponsel ke kiri → Kembali\n• Sentakkan ponsel ke bawah → Beranda\n\nJika layar sentuh tidak dapat digunakan, layanan dapat diaktifkan lewat ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Sensor vektor rotasi tidak ditemukan — GyroMouse tidak dapat bekerja di perangkat ini</string>
+    <string name="toast_started">GyroMouse dimulai: miringkan untuk bergerak, volume naik untuk ketuk, volume turun untuk ke tengah</string>
+    <string name="toast_recentered">Kembali ke tengah</string>
+    <string name="toast_back">◀ Kembali</string>
+    <string name="toast_home">● Beranda</string>
+    <string name="toast_rec_started">Merekam data sensor: %1$s</string>
+    <string name="toast_rec_stopped">Perekaman dihentikan</string>
+    <string name="toast_rec_failed">Gagal memulai perekaman: %1$s</string>
+    <string name="notif_channel">Tetap aktif</string>
+    <string name="notif_title">GyroMouse sedang berjalan</string>
+    <string name="notif_text">Layanan penunjuk aktif — jangan dihapus</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">GyroMouse ポインター</string>
+    <string name="service_desc">端末を傾けて画面上のポインターを操作します。音量アップ：短押し=タップ、長押し=ロングタップ。音量ダウン：短押し=中心リセット、押しながら傾ける=ドラッグ。左フリック=戻る、下フリック=ホーム。タッチスクリーンが故障した端末のための代替操作手段です。</string>
+    <string name="main_title">GyroMouse — ジャイロ仮想マウス</string>
+    <string name="status_enabled">✅ サービス実行中 — ポインターが表示されているはずです</string>
+    <string name="status_disabled">❌ サービスが有効になっていません</string>
+    <string name="btn_open_accessibility">ユーザー補助設定を開いて有効にする</string>
+    <string name="settings_section">設定（即時反映）</string>
+    <string name="sensitivity_label">ポインター感度：%1$d%%</string>
+    <string name="flick_switch">フリックジェスチャー（左=戻る、下=ホーム）</string>
+    <string name="flick_scale_label">フリックの強さ：%1$d%%（大きいほど誤動作しにくい）</string>
+    <string name="help_text">使い方：\n\n• 端末を傾ける → ポインターがその方向へ移動（傾きが大きいほど速い）\n• 音量アップ短押し → タップ\n• 音量アップ長押し → ロングタップ\n• 音量ダウン短押し → 中心リセット（現在の持ち方が基準に）\n• 音量ダウンを押しながら傾ける → ドラッグ / スワイプ\n• 端末を左にフリック → 戻る\n• 端末を下にフリック → ホーム\n\nタッチ操作ができない場合は ADB でサービスを有効化できます：\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">回転ベクトルセンサーが見つかりません — この端末では GyroMouse を使用できません</string>
+    <string name="toast_started">GyroMouse 起動：傾けて移動、音量アップでタップ、音量ダウンでリセット</string>
+    <string name="toast_recentered">中心をリセットしました</string>
+    <string name="toast_back">◀ 戻る</string>
+    <string name="toast_home">● ホーム</string>
+    <string name="toast_rec_started">センサーデータを記録中：%1$s</string>
+    <string name="toast_rec_stopped">記録を停止しました</string>
+    <string name="toast_rec_failed">記録を開始できませんでした：%1$s</string>
+    <string name="notif_channel">常駐</string>
+    <string name="notif_title">GyroMouse 実行中</string>
+    <string name="notif_text">ポインターサービス動作中 — 消去しないでください</string>
+</resources>

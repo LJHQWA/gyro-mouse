@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">ตัวชี้ GyroMouse</string>
+    <string name="service_desc">เลื่อนตัวชี้บนหน้าจอด้วยการเอียงโทรศัพท์ ปุ่มเพิ่มเสียง: กดสั้น = แตะ, กดค้าง = กดค้างบนหน้าจอ ปุ่มลดเสียง: กดสั้น = จัดกึ่งกลางใหม่, กดค้าง + เอียง = ลาก สะบัดไปทางซ้าย = ย้อนกลับ สะบัดลง = หน้าหลัก วิธีป้อนข้อมูลทางเลือกสำหรับอุปกรณ์ที่หน้าจอสัมผัสเสีย</string>
+    <string name="main_title">GyroMouse — เมาส์เสมือนไจโรสโคป</string>
+    <string name="status_enabled">✅ บริการทำงานอยู่ — ควรเห็นตัวชี้บนหน้าจอ</string>
+    <string name="status_disabled">❌ ยังไม่ได้เปิดใช้บริการ</string>
+    <string name="btn_open_accessibility">เปิดการตั้งค่าการช่วยเหลือการเข้าถึงเพื่อเปิดใช้</string>
+    <string name="settings_section">การตั้งค่า (มีผลทันที)</string>
+    <string name="sensitivity_label">ความไวของตัวชี้: %1$d%%</string>
+    <string name="flick_switch">ท่าสะบัด (ซ้าย = ย้อนกลับ, ลง = หน้าหลัก)</string>
+    <string name="flick_scale_label">แรงกระตุ้น: %1$d%% (ยิ่งมากยิ่งลดการทำงานโดยไม่ตั้งใจ)</string>
+    <string name="help_text">วิธีใช้:\n\n• เอียงโทรศัพท์ → ตัวชี้เลื่อนไปทางนั้น (เอียงมาก = เร็วขึ้น)\n• กดเพิ่มเสียงสั้น ๆ → แตะ\n• กดเพิ่มเสียงค้าง → กดค้างบนหน้าจอ\n• กดลดเสียงสั้น ๆ → จัดกึ่งกลางใหม่ (ท่าจับปัจจุบันกลายเป็นจุดสมดุล)\n• กดลดเสียงค้าง + เอียง → ลาก / ปัด\n• สะบัดโทรศัพท์ไปทางซ้าย → ย้อนกลับ\n• สะบัดโทรศัพท์ลง → หน้าหลัก\n\nหากหน้าจอสัมผัสใช้งานไม่ได้ สามารถเปิดใช้บริการผ่าน ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">ไม่พบเซ็นเซอร์เวกเตอร์การหมุน — GyroMouse ใช้งานบนอุปกรณ์นี้ไม่ได้</string>
+    <string name="toast_started">GyroMouse เริ่มทำงาน: เอียงเพื่อเลื่อน เพิ่มเสียงเพื่อแตะ ลดเสียงเพื่อจัดกึ่งกลาง</string>
+    <string name="toast_recentered">จัดกึ่งกลางแล้ว</string>
+    <string name="toast_back">◀ ย้อนกลับ</string>
+    <string name="toast_home">● หน้าหลัก</string>
+    <string name="toast_rec_started">กำลังบันทึกข้อมูลเซ็นเซอร์: %1$s</string>
+    <string name="toast_rec_stopped">หยุดบันทึกแล้ว</string>
+    <string name="toast_rec_failed">เริ่มบันทึกไม่สำเร็จ: %1$s</string>
+    <string name="notif_channel">คงการทำงาน</string>
+    <string name="notif_title">GyroMouse กำลังทำงาน</string>
+    <string name="notif_text">บริการตัวชี้ทำงานอยู่ — โปรดอย่าลบ</string>
+</resources>

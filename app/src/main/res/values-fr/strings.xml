@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">Pointeur GyroMouse</string>
+    <string name="service_desc">Déplacez un pointeur à l\'écran en inclinant le téléphone. Volume + : appui court = toucher, appui long = appui prolongé. Volume − : appui court = recentrer, maintenir + incliner = glisser. Coup vers la gauche = Retour, coup vers le bas = Accueil. Une méthode de saisie alternative pour les appareils dont l\'écran tactile est cassé.</string>
+    <string name="main_title">GyroMouse — souris virtuelle gyroscopique</string>
+    <string name="status_enabled">✅ Service actif — le pointeur devrait être visible</string>
+    <string name="status_disabled">❌ Service non activé</string>
+    <string name="btn_open_accessibility">Ouvrir les paramètres d\'accessibilité</string>
+    <string name="settings_section">Réglages (effet immédiat)</string>
+    <string name="sensitivity_label">Sensibilité du pointeur : %1$d%%</string>
+    <string name="flick_switch">Gestes rapides (gauche = Retour, bas = Accueil)</string>
+    <string name="flick_scale_label">Force de déclenchement : %1$d%% (plus élevé = moins de déclenchements accidentels)</string>
+    <string name="help_text">Utilisation :\n\n• Inclinez le téléphone → le pointeur se déplace dans cette direction (plus incliné = plus rapide)\n• Volume + court → toucher\n• Volume + long → appui prolongé\n• Volume − court → recentrer (la prise en main actuelle devient neutre)\n• Maintenir volume − + incliner → glisser / balayer\n• Coup sec vers la gauche → Retour\n• Coup sec vers le bas → Accueil\n\nSi l\'écran tactile est inutilisable, le service peut être activé via ADB :\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Capteur de vecteur de rotation introuvable — GyroMouse ne peut pas fonctionner sur cet appareil</string>
+    <string name="toast_started">GyroMouse démarré : inclinez pour déplacer, volume + pour toucher, volume − pour recentrer</string>
+    <string name="toast_recentered">Recentré</string>
+    <string name="toast_back">◀ Retour</string>
+    <string name="toast_home">● Accueil</string>
+    <string name="toast_rec_started">Enregistrement des données capteur : %1$s</string>
+    <string name="toast_rec_stopped">Enregistrement arrêté</string>
+    <string name="toast_rec_failed">Échec du démarrage de l\'enregistrement : %1$s</string>
+    <string name="notif_channel">Maintien en vie</string>
+    <string name="notif_title">GyroMouse en cours d\'exécution</string>
+    <string name="notif_text">Service de pointeur actif — ne pas supprimer</string>
+</resources>

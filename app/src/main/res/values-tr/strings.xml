@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">GyroMouse işaretçisi</string>
+    <string name="service_desc">Telefonu eğerek ekrandaki işaretçiyi hareket ettirin. Ses açma: kısa basış = dokunma, uzun = uzun basma. Ses kısma: kısa = merkeze al, basılı tut + eğ = sürükle. Sola savurma = Geri, aşağı savurma = Ana ekran. Dokunmatik ekranı bozuk cihazlar için alternatif bir giriş yöntemi.</string>
+    <string name="main_title">GyroMouse — jiroskopik sanal fare</string>
+    <string name="status_enabled">✅ Hizmet çalışıyor — işaretçi görünüyor olmalı</string>
+    <string name="status_disabled">❌ Hizmet etkin değil</string>
+    <string name="btn_open_accessibility">Etkinleştirmek için Erişilebilirlik ayarlarını aç</string>
+    <string name="settings_section">Ayarlar (anında geçerli)</string>
+    <string name="sensitivity_label">İşaretçi hassasiyeti: %1$d%%</string>
+    <string name="flick_switch">Savurma hareketleri (sol = Geri, aşağı = Ana ekran)</string>
+    <string name="flick_scale_label">Tetikleme kuvveti: %1$d%% (yüksek = daha az yanlışlıkla tetiklenme)</string>
+    <string name="help_text">Kullanım:\n\n• Telefonu eğin → işaretçi o yöne hareket eder (daha fazla eğim = daha hızlı)\n• Ses açma kısa basış → dokunma\n• Ses açma uzun basış → uzun basma\n• Ses kısma kısa basış → merkeze al (mevcut tutuş nötr olur)\n• Ses kısmayı basılı tut + eğ → sürükle / kaydır\n• Telefonu sola savur → Geri\n• Telefonu aşağı savur → Ana ekran\n\nDokunmatik ekran kullanılamıyorsa hizmet ADB ile etkinleştirilebilir:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Dönme vektörü sensörü bulunamadı — GyroMouse bu cihazda çalışamaz</string>
+    <string name="toast_started">GyroMouse başlatıldı: eğerek hareket, ses açma ile dokunma, ses kısma ile merkeze alma</string>
+    <string name="toast_recentered">Merkeze alındı</string>
+    <string name="toast_back">◀ Geri</string>
+    <string name="toast_home">● Ana ekran</string>
+    <string name="toast_rec_started">Sensör verileri kaydediliyor: %1$s</string>
+    <string name="toast_rec_stopped">Kayıt durduruldu</string>
+    <string name="toast_rec_failed">Kayıt başlatılamadı: %1$s</string>
+    <string name="notif_channel">Canlı tut</string>
+    <string name="notif_title">GyroMouse çalışıyor</string>
+    <string name="notif_text">İşaretçi hizmeti etkin — lütfen kaldırmayın</string>
+</resources>

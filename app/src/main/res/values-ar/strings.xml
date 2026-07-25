@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">مؤشر GyroMouse</string>
+    <string name="service_desc">حرّك مؤشرًا على الشاشة بإمالة الهاتف. رفع الصوت: ضغطة قصيرة = نقرة، طويلة = ضغط مطوّل. خفض الصوت: قصيرة = إعادة التمركز، الاستمرار + الإمالة = السحب. هزّة لليسار = رجوع، هزّة للأسفل = الشاشة الرئيسية. وسيلة إدخال بديلة للأجهزة ذات شاشة اللمس المعطّلة.</string>
+    <string name="main_title">GyroMouse — فأرة افتراضية بالجيروسكوب</string>
+    <string name="status_enabled">✅ الخدمة تعمل — يجب أن يظهر المؤشر</string>
+    <string name="status_disabled">❌ الخدمة غير مفعّلة</string>
+    <string name="btn_open_accessibility">افتح إعدادات إمكانية الوصول للتفعيل</string>
+    <string name="settings_section">الإعدادات (تُطبَّق فورًا)</string>
+    <string name="sensitivity_label">حساسية المؤشر: %1$d%%</string>
+    <string name="flick_switch">إيماءات الهزّ (يسار = رجوع، أسفل = الرئيسية)</string>
+    <string name="flick_scale_label">قوة التفعيل: %1$d%% (أعلى = تفعيلات عرضية أقل)</string>
+    <string name="help_text">طريقة الاستخدام:\n\n• أمِل الهاتف → يتحرك المؤشر في ذلك الاتجاه (ميل أكبر = أسرع)\n• رفع الصوت ضغطة قصيرة → نقرة\n• رفع الصوت ضغطة طويلة → ضغط مطوّل\n• خفض الصوت ضغطة قصيرة → إعادة التمركز (تصبح القبضة الحالية هي الوضع المحايد)\n• الاستمرار بخفض الصوت + الإمالة → سحب / تمرير\n• هزّ الهاتف لليسار → رجوع\n• هزّ الهاتف للأسفل → الشاشة الرئيسية\n\nإذا كانت شاشة اللمس غير صالحة، يمكن تفعيل الخدمة عبر ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">لم يُعثر على مستشعر متجه الدوران — لا يمكن لـ GyroMouse العمل على هذا الجهاز</string>
+    <string name="toast_started">تم تشغيل GyroMouse: أمِل للتحريك، رفع الصوت للنقر، خفض الصوت لإعادة التمركز</string>
+    <string name="toast_recentered">تمت إعادة التمركز</string>
+    <string name="toast_back">◀ رجوع</string>
+    <string name="toast_home">● الرئيسية</string>
+    <string name="toast_rec_started">جارٍ تسجيل بيانات المستشعرات: %1$s</string>
+    <string name="toast_rec_stopped">توقف التسجيل</string>
+    <string name="toast_rec_failed">فشل بدء التسجيل: %1$s</string>
+    <string name="notif_channel">الإبقاء نشطًا</string>
+    <string name="notif_title">GyroMouse يعمل</string>
+    <string name="notif_text">خدمة المؤشر نشطة — يُرجى عدم الإزالة</string>
+</resources>

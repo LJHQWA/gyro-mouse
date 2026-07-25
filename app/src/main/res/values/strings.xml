@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">GyroMouse</string>
+    <string name="service_label">GyroMouse pointer</string>
+    <string name="service_desc">Move an on-screen pointer by tilting the phone. Volume up: short press = tap, long press = long-press. Volume down: short press = re-center, hold + tilt = drag. Flick left = Back, flick down = Home. An alternative input method for devices with a broken touch screen.</string>
+
+    <!-- Main screen -->
+    <string name="main_title">GyroMouse — Gyroscope Virtual Mouse</string>
+    <string name="status_enabled">✅ Service is running — the pointer should be visible</string>
+    <string name="status_disabled">❌ Service is not enabled</string>
+    <string name="btn_open_accessibility">Open Accessibility settings to enable</string>
+    <string name="settings_section">Settings (applied instantly)</string>
+    <string name="sensitivity_label">Pointer sensitivity: %1$d%%</string>
+    <string name="flick_switch">Flick gestures (left = Back, down = Home)</string>
+    <string name="flick_scale_label">Flick trigger force: %1$d%% (higher = fewer accidental triggers)</string>
+    <string name="help_text">How to use:\n\n• Tilt the phone → the pointer moves in that direction (steeper tilt = faster)\n• Volume up, short press → tap\n• Volume up, long press → long-press\n• Volume down, short press → re-center (current grip becomes neutral)\n• Hold volume down + tilt → drag / swipe\n• Flick the phone left → Back\n• Flick the phone down → Home\n\nIf the touch screen is unusable, the service can be enabled via ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+
+    <!-- Service toasts -->
+    <string name="toast_no_sensor">No rotation vector sensor found — GyroMouse cannot work on this device</string>
+    <string name="toast_started">GyroMouse started: tilt to move, volume up to tap, volume down to re-center</string>
+    <string name="toast_recentered">Re-centered</string>
+    <string name="toast_back">◀ Back</string>
+    <string name="toast_home">● Home</string>
+    <string name="toast_rec_started">Recording sensor data: %1$s</string>
+    <string name="toast_rec_stopped">Recording stopped</string>
+    <string name="toast_rec_failed">Failed to start recording: %1$s</string>
+
+    <!-- Keep-alive notification -->
+    <string name="notif_channel">Keep-alive</string>
+    <string name="notif_title">GyroMouse is running</string>
+    <string name="notif_text">Pointer service active — please do not remove</string>
+</resources>

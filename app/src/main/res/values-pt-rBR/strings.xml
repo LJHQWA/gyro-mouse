@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">Ponteiro GyroMouse</string>
+    <string name="service_desc">Mova um ponteiro na tela inclinando o telefone. Volume +: toque curto = clique, longo = pressão longa. Volume −: curto = recentralizar, segurar + inclinar = arrastar. Movimento rápido para a esquerda = Voltar, para baixo = Início. Um método de entrada alternativo para aparelhos com a tela sensível ao toque quebrada.</string>
+    <string name="main_title">GyroMouse — mouse virtual giroscópico</string>
+    <string name="status_enabled">✅ Serviço em execução — o ponteiro deve estar visível</string>
+    <string name="status_disabled">❌ Serviço não ativado</string>
+    <string name="btn_open_accessibility">Abrir configurações de acessibilidade para ativar</string>
+    <string name="settings_section">Configurações (efeito imediato)</string>
+    <string name="sensitivity_label">Sensibilidade do ponteiro: %1$d%%</string>
+    <string name="flick_switch">Gestos rápidos (esquerda = Voltar, baixo = Início)</string>
+    <string name="flick_scale_label">Força de acionamento: %1$d%% (maior = menos acionamentos acidentais)</string>
+    <string name="help_text">Como usar:\n\n• Incline o telefone → o ponteiro se move naquela direção (mais inclinação = mais rápido)\n• Volume +, toque curto → clique\n• Volume +, toque longo → pressão longa\n• Volume −, toque curto → recentralizar (a pegada atual vira o neutro)\n• Segurar volume − + inclinar → arrastar / deslizar\n• Movimento rápido para a esquerda → Voltar\n• Movimento rápido para baixo → Início\n\nSe a tela sensível ao toque não funcionar, o serviço pode ser ativado via ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Sensor de vetor de rotação não encontrado — o GyroMouse não funciona neste aparelho</string>
+    <string name="toast_started">GyroMouse iniciado: incline para mover, volume + para clicar, volume − para recentralizar</string>
+    <string name="toast_recentered">Recentralizado</string>
+    <string name="toast_back">◀ Voltar</string>
+    <string name="toast_home">● Início</string>
+    <string name="toast_rec_started">Gravando dados dos sensores: %1$s</string>
+    <string name="toast_rec_stopped">Gravação interrompida</string>
+    <string name="toast_rec_failed">Falha ao iniciar a gravação: %1$s</string>
+    <string name="notif_channel">Manter ativo</string>
+    <string name="notif_title">GyroMouse em execução</string>
+    <string name="notif_text">Serviço de ponteiro ativo — não remova</string>
+</resources>

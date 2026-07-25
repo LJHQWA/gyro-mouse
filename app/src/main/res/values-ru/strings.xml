@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">Указатель GyroMouse</string>
+    <string name="service_desc">Управляйте экранным указателем, наклоняя телефон. Громкость +: короткое нажатие = тап, длинное = долгое нажатие. Громкость −: короткое = центрирование, удержание + наклон = перетаскивание. Рывок влево = Назад, рывок вниз = Домой. Альтернативный способ ввода для устройств с разбитым сенсорным экраном.</string>
+    <string name="main_title">GyroMouse — виртуальная гиро-мышь</string>
+    <string name="status_enabled">✅ Служба работает — указатель должен быть виден</string>
+    <string name="status_disabled">❌ Служба не включена</string>
+    <string name="btn_open_accessibility">Открыть настройки спец. возможностей</string>
+    <string name="settings_section">Настройки (применяются сразу)</string>
+    <string name="sensitivity_label">Чувствительность указателя: %1$d%%</string>
+    <string name="flick_switch">Жесты-рывки (влево = Назад, вниз = Домой)</string>
+    <string name="flick_scale_label">Сила срабатывания: %1$d%% (больше = меньше случайных срабатываний)</string>
+    <string name="help_text">Как пользоваться:\n\n• Наклоните телефон → указатель движется в эту сторону (сильнее наклон = быстрее)\n• Громкость +, короткое нажатие → тап\n• Громкость +, длинное нажатие → долгое нажатие\n• Громкость −, короткое нажатие → центрирование (текущий хват становится нейтральным)\n• Удерживая громкость − + наклон → перетаскивание / свайп\n• Рывок телефона влево → Назад\n• Рывок телефона вниз → Домой\n\nЕсли сенсорный экран не работает, службу можно включить через ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Датчик вектора вращения не найден — GyroMouse не может работать на этом устройстве</string>
+    <string name="toast_started">GyroMouse запущен: наклоняйте для движения, громкость + — тап, громкость − — центрирование</string>
+    <string name="toast_recentered">Отцентрировано</string>
+    <string name="toast_back">◀ Назад</string>
+    <string name="toast_home">● Домой</string>
+    <string name="toast_rec_started">Запись данных датчиков: %1$s</string>
+    <string name="toast_rec_stopped">Запись остановлена</string>
+    <string name="toast_rec_failed">Не удалось начать запись: %1$s</string>
+    <string name="notif_channel">Поддержание работы</string>
+    <string name="notif_title">GyroMouse работает</string>
+    <string name="notif_text">Служба указателя активна — не удаляйте</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">Con trỏ GyroMouse</string>
+    <string name="service_desc">Di chuyển con trỏ trên màn hình bằng cách nghiêng điện thoại. Tăng âm lượng: nhấn ngắn = chạm, nhấn giữ = nhấn giữ màn hình. Giảm âm lượng: nhấn ngắn = căn giữa lại, giữ + nghiêng = kéo. Hất sang trái = Quay lại, hất xuống = Màn hình chính. Phương thức nhập thay thế cho thiết bị có màn hình cảm ứng bị hỏng.</string>
+    <string name="main_title">GyroMouse — chuột ảo con quay hồi chuyển</string>
+    <string name="status_enabled">✅ Dịch vụ đang chạy — con trỏ sẽ hiển thị</string>
+    <string name="status_disabled">❌ Dịch vụ chưa được bật</string>
+    <string name="btn_open_accessibility">Mở cài đặt Trợ năng để bật</string>
+    <string name="settings_section">Cài đặt (áp dụng ngay)</string>
+    <string name="sensitivity_label">Độ nhạy con trỏ: %1$d%%</string>
+    <string name="flick_switch">Cử chỉ hất (trái = Quay lại, xuống = Màn hình chính)</string>
+    <string name="flick_scale_label">Lực kích hoạt: %1$d%% (cao hơn = ít kích hoạt nhầm hơn)</string>
+    <string name="help_text">Cách dùng:\n\n• Nghiêng điện thoại → con trỏ di chuyển theo hướng đó (nghiêng nhiều = nhanh hơn)\n• Tăng âm lượng nhấn ngắn → chạm\n• Tăng âm lượng nhấn giữ → nhấn giữ màn hình\n• Giảm âm lượng nhấn ngắn → căn giữa lại (tư thế cầm hiện tại thành trung lập)\n• Giữ giảm âm lượng + nghiêng → kéo / vuốt\n• Hất điện thoại sang trái → Quay lại\n• Hất điện thoại xuống → Màn hình chính\n\nNếu màn hình cảm ứng không dùng được, có thể bật dịch vụ qua ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Không tìm thấy cảm biến vectơ xoay — GyroMouse không thể hoạt động trên thiết bị này</string>
+    <string name="toast_started">GyroMouse đã khởi động: nghiêng để di chuyển, tăng âm lượng để chạm, giảm âm lượng để căn giữa</string>
+    <string name="toast_recentered">Đã căn giữa</string>
+    <string name="toast_back">◀ Quay lại</string>
+    <string name="toast_home">● Màn hình chính</string>
+    <string name="toast_rec_started">Đang ghi dữ liệu cảm biến: %1$s</string>
+    <string name="toast_rec_stopped">Đã dừng ghi</string>
+    <string name="toast_rec_failed">Không thể bắt đầu ghi: %1$s</string>
+    <string name="notif_channel">Duy trì hoạt động</string>
+    <string name="notif_title">GyroMouse đang chạy</string>
+    <string name="notif_text">Dịch vụ con trỏ đang hoạt động — vui lòng không xóa</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_label">Puntatore GyroMouse</string>
+    <string name="service_desc">Muovi un puntatore sullo schermo inclinando il telefono. Volume su: pressione breve = tocco, lunga = pressione prolungata. Volume giù: breve = ricentra, tieni premuto + inclina = trascina. Scatto a sinistra = Indietro, scatto in basso = Home. Un metodo di input alternativo per dispositivi con touch screen rotto.</string>
+    <string name="main_title">GyroMouse — mouse virtuale giroscopico</string>
+    <string name="status_enabled">✅ Servizio in esecuzione — il puntatore dovrebbe essere visibile</string>
+    <string name="status_disabled">❌ Servizio non attivato</string>
+    <string name="btn_open_accessibility">Apri le impostazioni di accessibilità per attivare</string>
+    <string name="settings_section">Impostazioni (effetto immediato)</string>
+    <string name="sensitivity_label">Sensibilità del puntatore: %1$d%%</string>
+    <string name="flick_switch">Gesti a scatto (sinistra = Indietro, giù = Home)</string>
+    <string name="flick_scale_label">Forza di attivazione: %1$d%% (più alta = meno attivazioni accidentali)</string>
+    <string name="help_text">Come si usa:\n\n• Inclina il telefono → il puntatore si muove in quella direzione (più inclinazione = più veloce)\n• Volume su, pressione breve → tocco\n• Volume su, pressione lunga → pressione prolungata\n• Volume giù, pressione breve → ricentra (l\'impugnatura attuale diventa neutra)\n• Tieni premuto volume giù + inclina → trascina / scorri\n• Scatto del telefono a sinistra → Indietro\n• Scatto del telefono in basso → Home\n\nSe il touch screen è inutilizzabile, il servizio può essere attivato via ADB:\nadb shell settings put secure enabled_accessibility_services com.gyromouse.app/com.gyromouse.app.GyroMouseService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="toast_no_sensor">Sensore del vettore di rotazione non trovato — GyroMouse non può funzionare su questo dispositivo</string>
+    <string name="toast_started">GyroMouse avviato: inclina per muovere, volume su per toccare, volume giù per ricentrare</string>
+    <string name="toast_recentered">Ricentrato</string>
+    <string name="toast_back">◀ Indietro</string>
+    <string name="toast_home">● Home</string>
+    <string name="toast_rec_started">Registrazione dati sensori: %1$s</string>
+    <string name="toast_rec_stopped">Registrazione interrotta</string>
+    <string name="toast_rec_failed">Impossibile avviare la registrazione: %1$s</string>
+    <string name="notif_channel">Mantenimento attivo</string>
+    <string name="notif_title">GyroMouse in esecuzione</string>
+    <string name="notif_text">Servizio puntatore attivo — non rimuovere</string>
+</resources>
